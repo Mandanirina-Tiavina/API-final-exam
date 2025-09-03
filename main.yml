@@ -1,0 +1,45 @@
+openapi: 3.0.3
+info:
+  title: STD24083
+  description: Tshis is a specification of STD24083
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000
+paths:
+  /health:
+    get:
+      responses:
+        200:
+          description: Health is OK
+          content:
+            text/plain:
+              schema:
+                type: string
+                example: ok
+  /phones:
+    post:
+      responses:
+        201:
+          description: Phone created
+          content:
+            application/json:
+              schema:
+                type: object
+
+
+
+
+    get:
+      responses:
+        200:
+          description: List of phone
+          content:
+
+  /phones/{id}:
+    get:
+      responses:
+        200:
+          description: List of phone found by id
+          content:
+
+components:
